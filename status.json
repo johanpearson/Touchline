@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
   "ref": "main",
-  "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
-  "ok": true,
-  "failing": [],
+  "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
+  "ok": false,
+  "failing": [
+    "mutation"
+  ],
   "jobs": [
     {
       "job": "balance",
@@ -13,25 +15,25 @@
       "status": "pass",
       "message": "pass",
       "outcome": "success",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
       "ref": "main",
-      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
+      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
       "metrics": {}
     },
     {
       "job": "mutation",
       "label": "mutation",
-      "status": "pass",
-      "message": "94.2%",
-      "outcome": "success",
-      "date": "2026-12-08",
+      "status": "red",
+      "message": "mutation failed",
+      "outcome": "failure",
+      "date": "2026-12-09",
       "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
       "ref": "main",
-      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
+      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
       "metrics": {
-        "mutationScore": 94.15,
-        "durationMinutes": 70.4
+        "mutationScore": 94.09,
+        "durationMinutes": 70.2
       }
     },
     {
@@ -40,10 +42,10 @@
       "status": "pass",
       "message": "pass",
       "outcome": "success",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
       "ref": "main",
-      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
+      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
       "metrics": {}
     },
     {
@@ -52,10 +54,10 @@
       "status": "pass",
       "message": "pass",
       "outcome": "success",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
       "ref": "main",
-      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
+      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
       "metrics": {}
     },
     {
@@ -64,10 +66,10 @@
       "status": "pass",
       "message": "pass",
       "outcome": "success",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "sha": "462131a6ddc67da6af88946fa77ffa72523113a6",
       "ref": "main",
-      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/47968249251",
+      "runUrl": "https://github.com/johanpearson/Touchline/actions/runs/48210528213",
       "metrics": {}
     }
   ]
